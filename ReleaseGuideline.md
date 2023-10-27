@@ -2,6 +2,7 @@ Here are the steps to publishing a new release.
 
 Prepare local `develop` branch:
 ```bash
+git fetch origin
 git checkout develop
 git pull
 ```
@@ -10,6 +11,11 @@ Decide to increment either the major, minor and/or micro version numbers. Most o
 ```bash
 git branch rel-0.2.0
 git checkout rel-0.2.0
+```
+
+Merge everything from `develop`, keep default "Merge ..." message:
+```bash
+git merge -X theirs origin/develop
 ```
 
 Edit `pypestutils/version.py` like this:
