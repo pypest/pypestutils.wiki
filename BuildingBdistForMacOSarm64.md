@@ -1,6 +1,6 @@
 GitHub Actions are currently not available for the free tier for macOS arm64 architectures, so a manual build and upload is necessary.
 
-## Step one: install CPython
+## Step one: Install CPython
 
 If not already installed, go to https://www.python.org/downloads/macos/ and download a stable release (any supported version will work). This usually gets installed to `/usr/local/python3`
 
@@ -33,10 +33,13 @@ cd pypestutils-$VERSION
 CIBW_BUILD="cp311-*" cibuildwheel --platform macos --archs arm64
 ```
 
-## Step four: check build and upload wheel
+## Step four: Check build and upload wheel to PyPI
 
 Check that the correct wheel was built and meets the standards before uploading. There should only be one file in `wheelhouse` that ends with `_arm64.whl`:
 ```bash
 twine check --strict wheelhouse/*
+```
+If this looks good, make sure PyPI permissions are configured then upload the wheels:
+```bash
 twine upload wheelhouse/*
 ```
