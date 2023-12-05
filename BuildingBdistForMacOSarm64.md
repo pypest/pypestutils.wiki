@@ -17,7 +17,7 @@ pip install cibuildwheel twine
 
 ## Step three: Download and build
 
-With the below excerpt, update VERSION with the tagged release version. Also, match CIBW_BUILD with the Python version.
+With the below excerpt, **update VERSION** with the tagged release version. Also, match CIBW_BUILD with the **Python version**.
 ```bash
 VERSION="0.1.0"
 
@@ -35,7 +35,7 @@ CIBW_BUILD="cp311-*" cibuildwheel --platform macos --archs arm64
 
 ## Step four: Check build and upload wheel to PyPI
 
-Check that the correct wheel was built and meets the standards before uploading. There should only be one file in `wheelhouse` that ends with `_arm64.whl`:
+Check that the correct wheel was built and meets the standards before uploading. There should only be **one file** in `wheelhouse` that ends with `_arm64.whl`:
 ```bash
 twine check --strict wheelhouse/*
 ```
