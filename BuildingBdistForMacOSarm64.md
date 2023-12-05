@@ -4,7 +4,10 @@ GitHub Actions are currently not available for the free tier for macOS arm64 arc
 
 If not already installed, go to https://www.python.org/downloads/macos/ and download a stable release (any supported version will work). This usually gets installed to `/usr/local/python3`
 
-## Prepare a virtual environment
+See more about the [cibuildwheel setup](https://cibuildwheel.readthedocs.io/en/stable/setup/), specifically that macOS needs to have native build tools installed.
+
+## Step two: Prepare a virtual environment
+Create a temporary [venv](https://docs.python.org/3/library/venv.html) to install the Python build tools:
 ```bash
 /usr/local/bin/python3 -venv /tmp/py311
 source /tmp/py311/bin/activate
