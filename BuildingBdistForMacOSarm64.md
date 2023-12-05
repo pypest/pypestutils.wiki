@@ -32,3 +32,10 @@ cd pypestutils-$VERSION
 
 CIBW_BUILD="cp311-*" cibuildwheel --platform macos --archs arm64
 ```
+
+# Step four: check build and upload wheel
+Check that the correct wheel was built and meets the standards before uploading. There should only be one file in `wheelhouse` that ends with `_arm64.whl`:
+```bash
+twine check --strict wheelhouse/*
+twine upload wheelhouse/*
+```
