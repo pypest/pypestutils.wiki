@@ -9,7 +9,7 @@ See more about the [cibuildwheel setup](https://cibuildwheel.readthedocs.io/en/s
 ## Step two: Prepare a virtual environment
 Create a temporary [venv](https://docs.python.org/3/library/venv.html) to install the Python build tools:
 ```bash
-/usr/local/bin/python3 -venv /tmp/py311
+/usr/local/bin/python3 -m venv /tmp/py311
 source /tmp/py311/bin/activate
 pip install --upgrade pip
 pip install cibuildwheel twine
