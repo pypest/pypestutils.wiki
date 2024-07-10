@@ -9,8 +9,7 @@ git pull
 
 Decide to increment either the major, minor and/or micro version numbers. Most of the time this will be the minor number. Now create a release branch based on the new version:
 ```bash
-git branch rel-0.2.0
-git checkout rel-0.2.0
+git checkout -b rel-0.2.0
 ```
 
 Merge everything from `develop`, keep default "Merge ..." message:
