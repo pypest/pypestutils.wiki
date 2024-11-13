@@ -1,4 +1,4 @@
-GitHub Actions are currently not available for the free tier for macOS arm64 architectures, so a manual build and upload is necessary.
+GitHub Actions are now available for macOS arm64 architectures, so this document is now obsolete.
 
 ## Step one: Install CPython
 
