@@ -12,7 +12,7 @@ Here are the steps to publishing a new release.
     ```
 1. Edit the version file `pypestutils/version.py` like this:
     ```diff
-    - __version__ = "0.2.0.dev0"
+    - __version__ = "0.2.1.dev0"
     + __version__ = "0.3.0"
     ```
 1. Edit the version file:
@@ -40,3 +40,21 @@ Here are the steps to publishing a new release.
 1. On GitHub, create a new release, creating a new tag `v0.3.0`, using a title "Pre-alpha release 0.3.0" and content copied from part of `CHANGELOG.md`, which should look like this:<br />
     ![image](https://github.com/user-attachments/assets/25f888e4-3e5b-4da5-bbfc-16fd083f9560)<br />
     Click OK and it should be published on PyPI!
+1. Merge `main` back to `develop` like this:
+    ```bash
+    git checkout develop
+    git pull
+    git merge main
+    ```
+1. Prepare the next phase of development by incrementing the version like this:
+    ```diff
+    -__version__ = "0.3.0"
+    +__version__ = "0.3.1.dev0"
+    ```
+1. Create one last commit for the develop branch:
+    ```bash
+    git add pypestutils/version.py
+    git commit -m "Post-release 0.3.0"
+    git push origin develop
+    ```
+Done!
