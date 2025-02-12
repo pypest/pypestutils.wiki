@@ -30,3 +30,13 @@ Here are the steps to publishing a new release.
 1. On GitHub, create a new pull request, which should look like this:<br />
     ![Screenshot from 2023-10-27 12-39-33](https://github.com/pypest/pypestutils/assets/895458/503d76f0-1ca5-41c3-bd3c-d7941d656754)<br />
     Make sure tests pass, and (if needed) get feedback from others if the changelog looks ok. When ready, click "Squash and merge" should be good to go.
+1. Merge this release to `main` using the following steps:
+    ```bash
+    git checkout main
+    git pull
+    git merge rel-0.3.0
+    git push origin main
+    ```
+1. On GitHub, create a new release, creating a new tag `v0.3.0`, using a title "Pre-alpha release 0.3.0" and content copied from part of `CHANGELOG.md`, which should look like this:<br />
+    ![image](https://github.com/user-attachments/assets/25f888e4-3e5b-4da5-bbfc-16fd083f9560)<br />
+    Click OK and it should be published on PyPI!
